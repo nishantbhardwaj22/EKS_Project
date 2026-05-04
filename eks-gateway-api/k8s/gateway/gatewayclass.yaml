@@ -1,0 +1,8 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: GatewayClass
+metadata:
+  name: aws-alb
+  annotations:
+    description: "AWS Application Load Balancer Gateway Class"
+spec:
+  controllerName: eks.amazonaws.com/alb
